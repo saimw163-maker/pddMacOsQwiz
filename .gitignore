@@ -1,0 +1,48 @@
+# Gradle
+.gradle/
+build/
+# Локальный Gradle home (кэш дистрибутива и зависимостей)
+.gradle-user-home/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Kotlin
+*.class
+*.jar
+*.war
+*.ear
+# Gradle wrapper должен попадать в репозиторий (правило должно быть после *.jar)
+!gradle/wrapper/gradle-wrapper.jar
+.kotlin/
+
+# Compose Desktop
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Env / локальная конфигурация
+.env
+local.env
+
+# Данные и рабочие артефакты (не для публикации)
+# Исходный набор вопросов ПДД (клон https://github.com/etspring/pdd_russia)
+.pdd-source/
+# Сгенерированный SQL-дамп импорта (создаётся scripts/import_pdd.py)
+.pdd-import.sql
+# Служебные и временные файлы
+.app-run.log
+.line5.sql
+.t_a.sql
+.t_b.sql
+.t_c.sql
+.tt.sql
+.openclaude/
+AGGREGATION.md
